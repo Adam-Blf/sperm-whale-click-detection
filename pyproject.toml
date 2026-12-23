@@ -25,3 +25,4 @@ py-modules = ["sperm_whale"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
